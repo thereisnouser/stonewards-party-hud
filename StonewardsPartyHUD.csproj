@@ -6,6 +6,7 @@
     <ImplicitUsings>disable</ImplicitUsings>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
     <AssemblyName>StonewardsPartyHUD</AssemblyName>
+    <Version>0.5.2</Version>
     <RootNamespace>StonewardsPartyHUD</RootNamespace>
     <GameDir Condition="'$(GameDir)' == ''">$(STONEWARDS_GAME_DIR)</GameDir>
     <ManagedDir>$(GameDir)\StoneWards_Data\Managed</ManagedDir>

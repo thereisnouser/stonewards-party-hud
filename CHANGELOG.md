@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.2
+
+### Fixed
+- Restore wall health and destroyed-state readings using the renamed network properties in Stonewards 0.4.5.
+- Address repeated MissingMethodException errors caused by the previous wall API.
+
 ## 0.5.1
 
 ### Changed
