@@ -922,14 +922,14 @@ namespace StonewardsPartyHUD
                     if (wall == null || !wall.isActiveAndEnabled || !wall.isClient)
                         continue;
 
-                    float maximum = wall.NetworkcurrentMaxHealth;
+                    float maximum = wall.NetworksyncCurrentMaxHealth;
                     if (maximum <= 0f)
                         continue;
 
-                    _wallHealth += Mathf.Clamp(wall.NetworkcurrentHealth, 0f, maximum);
+                    _wallHealth += Mathf.Clamp(wall.NetworksyncCurrentHealth, 0f, maximum);
                     _wallMaxHealth += maximum;
                     _wallSections++;
-                    _wallBreached |= wall.NetworkisDestroyed;
+                    _wallBreached |= wall.NetworksyncIsDestroyed;
                 }
 
                 _hasWall = _wallSections > 0 && _wallMaxHealth > 0f;
